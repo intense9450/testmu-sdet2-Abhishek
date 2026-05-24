@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TestMu Smoke Suite" verbose="1" parallel="none">
+
+    <listeners>
+        <listener class-name="com.testmu.listeners.AllureTestListener"/>
+    </listeners>
+
+    <test name="Smoke - UI">
+        <parameter name="browser" value="chrome"/>
+        <groups>
+            <run><include name="smoke"/></run>
+        </groups>
+        <classes>
+            <class name="com.testmu.tests.ui.LoginTest"/>
+            <class name="com.testmu.tests.ui.DashboardTest"/>
+        </classes>
+    </test>
+
+    <test name="Smoke - API">
+        <groups>
+            <run><include name="smoke"/></run>
+        </groups>
+        <classes>
+            <class name="com.testmu.tests.api.UserApiTest"/>
+        </classes>
+    </test>
+
+</suite>

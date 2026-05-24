@@ -1,0 +1,8 @@
+email,password,expected_result
+wrong@email.com,wrongpass,error_invalid_credentials
+,password123,error_missing_email
+user@test.com,,error_missing_password
+notanemail,pass123,error_invalid_email_format
+admin'OR'1'='1,password,error_sql_injection_attempt
+<script>alert('xss')</script>@test.com,pass,error_xss_attempt
+user@test.com,   ,error_whitespace_password

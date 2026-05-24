@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TestMu API Suite" verbose="1" parallel="none">
+
+    <listeners>
+        <listener class-name="com.testmu.listeners.AllureTestListener"/>
+    </listeners>
+
+    <test name="API Tests">
+        <classes>
+            <class name="com.testmu.tests.api.UserApiTest"/>
+        </classes>
+    </test>
+
+</suite>

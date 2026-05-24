@@ -1,0 +1,8 @@
+name,email,phone,should_pass,scenario
+John Doe,john@example.com,+1-555-0100,true,valid_all_fields
+,jane@example.com,+1-555-0101,false,missing_name
+Bob,notanemail,+1-555-0102,false,invalid_email
+Alice,alice@test.com,,true,optional_phone_empty
+A very long name that exceeds the usual character limit for most form fields in production,test@test.com,123,false,name_too_long
+<script>alert('xss')</script>,xss@test.com,000,false,xss_in_name
+Normal,email@domain.co.uk,+44-20-7946-0958,true,valid_uk_phone

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TestMu Full Regression Suite" verbose="1" parallel="methods" thread-count="4">
+
+    <listeners>
+        <listener class-name="com.testmu.listeners.AllureTestListener"/>
+    </listeners>
+
+    <test name="UI Tests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.testmu.tests.ui.LoginTest"/>
+            <class name="com.testmu.tests.ui.DashboardTest"/>
+            <class name="com.testmu.tests.ui.FormValidationTest"/>
+        </classes>
+    </test>
+
+    <test name="API Tests">
+        <classes>
+            <class name="com.testmu.tests.api.UserApiTest"/>
+        </classes>
+    </test>
+
+    <test name="Integration Tests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.testmu.tests.integration.IntegrationTest"/>
+        </classes>
+    </test>
+
+</suite>

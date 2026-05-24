@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="TestMu UI Suite" verbose="1" parallel="none">
+
+    <listeners>
+        <listener class-name="com.testmu.listeners.AllureTestListener"/>
+    </listeners>
+
+    <test name="UI Tests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.testmu.tests.ui.LoginTest"/>
+            <class name="com.testmu.tests.ui.DashboardTest"/>
+            <class name="com.testmu.tests.ui.FormValidationTest"/>
+        </classes>
+    </test>
+
+</suite>
